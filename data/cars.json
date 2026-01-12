@@ -1,0 +1,155 @@
+[
+  {
+    "id": 0,
+    "brand": "Škoda",
+    "model": "Octavia",
+    "year": 2020,
+    "price": 25000,
+    "color": "Modrá",
+    "mileage": 150000
+  },
+  {
+    "brand": "BMW",
+    "model": "X1",
+    "year": 2025,
+    "price": 3000000,
+    "color": "Šedá",
+    "mileage": 1600,
+    "id": 1
+  },
+  {
+    "brand": "Škoda",
+    "model": "Octavia",
+    "year": 2018,
+    "price": 150000,
+    "color": "Zelená",
+    "mileage": 240000,
+    "id": 2
+  },
+  {
+    "brand": "Audi",
+    "model": "A6",
+    "year": 2024,
+    "price": 2500000,
+    "color": "Šedá",
+    "mileage": 16450,
+    "id": 3
+  },
+  {
+    "brand": "Škoda",
+    "model": "110 R Coupé",
+    "year": 1978,
+    "price": 280000,
+    "color": "Oranžová",
+    "mileage": 85000,
+    "id": 5
+  },
+  {
+    "brand": "Ford",
+    "model": "Mustang Fastback",
+    "year": 1967,
+    "price": 1450000,
+    "color": "Tmavě modrá",
+    "mileage": 24000,
+    "id": 6
+  },
+  {
+    "brand": "Tatra",
+    "model": "603",
+    "year": 1972,
+    "price": 890000,
+    "color": "Černá",
+    "mileage": 42500,
+    "id": 7
+  },
+  {
+    "brand": "Porsche",
+    "model": "911 GT3 RS",
+    "year": 2023,
+    "price": 6200000,
+    "color": "Zelená",
+    "mileage": 3500,
+    "id": 8
+  },
+  {
+    "brand": "Rolls-Royce",
+    "model": "Ghost",
+    "year": 2024,
+    "price": 9800000,
+    "color": "Bílá",
+    "mileage": 1200,
+    "id": 9
+  },
+  {
+    "brand": "Mercedes-Benz",
+    "model": "G 63 AMG",
+    "year": 2022,
+    "price": 4500000,
+    "color": "Matná černá",
+    "mileage": 15000,
+    "id": 10
+  },
+  {
+    "brand": "Ferrari",
+    "model": "SF90 Stradale",
+    "year": 2023,
+    "price": 14800000,
+    "color": "Červená",
+    "mileage": 2100,
+    "id": 11
+  },
+  {
+    "brand": "Lamborghini",
+    "model": "Urus Performante",
+    "year": 2024,
+    "price": 9450000,
+    "color": "Žlutá",
+    "mileage": 500,
+    "id": 12
+  },
+  {
+    "brand": "Mercedes-Benz",
+    "model": "300 SL Gullwing",
+    "year": 1955,
+    "price": 38000000,
+    "color": "Stříbrná",
+    "mileage": 48000,
+    "id": 13
+  },
+  {
+    "brand": "Aston Martin",
+    "model": "DB5",
+    "year": 1964,
+    "price": 24500000,
+    "color": "Stříbrná",
+    "mileage": 72000,
+    "id": 14
+  },
+  {
+    "brand": "Škoda",
+    "model": "Fabia II Combi",
+    "year": 2010,
+    "price": 85000,
+    "color": "Stříbrná",
+    "mileage": 210000,
+    "id": 15
+  },
+  {
+    "brand": "Volkswagen",
+    "model": "Golf V",
+    "year": 2007,
+    "price": 115000,
+    "color": "Černá",
+    "mileage": 245000,
+    "id": 16
+  },
+  {
+    "brand": "Ford",
+    "model": "Focus",
+    "year": 2011,
+    "price": 130000,
+    "color": "Modrá",
+    "mileage": 180000,
+    "id": 17
+  }
+]

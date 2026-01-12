@@ -1,0 +1,70 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> /F2 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> >> >> /MediaBox [0 0 595 842] /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2011 >>
+stream
+0 0 0 RG
+0 0 0 rg
+0 0 0 RG
+0 0 0 rg
+BT /F2 18 Tf 40 802 Td (FAKTURA - DANOVY DOKLAD) Tj ET
+BT /F2 14 Tf 350 802 Td (Cislo: 20240004) Tj ET
+1 w 40 782 m 550 782 l S
+BT /F2 12 Tf 40 762 Td (DODAVATEL:) Tj ET
+BT /F1 12 Tf 40 747 Td (Python Motors s.r.o.) Tj ET
+BT /F1 12 Tf 40 732 Td (Programatorska 42, Plzen) Tj ET
+BT /F2 12 Tf 300 762 Td (ODBERATEL:) Tj ET
+BT /F1 12 Tf 300 747 Td (Jan Jan) Tj ET
+BT /F1 12 Tf 300 732 Td (Rezim: Standardni) Tj ET
+BT /F1 10 Tf 40 692 Td (Banka: 123-456789/0100) Tj ET
+BT /F1 10 Tf 40 677 Td (Variabilni symbol: 20244) Tj ET
+BT /F1 10 Tf 300 692 Td (Datum vystaveni: 12.01.2026) Tj ET
+1 w 40 622 m 550 622 l S
+BT /F2 12 Tf 40 634 Td (Polozka / Popis) Tj ET
+BT /F2 12 Tf 350 634 Td (Zaklad) Tj ET
+BT /F2 12 Tf 420 634 Td (DPH) Tj ET
+BT /F2 12 Tf 490 634 Td (Celkem) Tj ET
+1 w 40 612 m 550 612 l S
+BT /F1 12 Tf 40 592 Td (Auto: Lamborghini Urus \(2025\)) Tj ET
+BT /F1 12 Tf 40 577 Td (VIN: ...000004, Najeto: 545 km) Tj ET
+BT /F1 12 Tf 350 592 Td (6280992) Tj ET
+BT /F1 12 Tf 420 592 Td (1319008) Tj ET
+BT /F1 12 Tf 490 592 Td (7600000) Tj ET
+1 w 40 562 m 550 562 l S
+BT /F1 12 Tf 40 492 Td (Zaklad dane:  6 280 991.74 Kc) Tj ET
+BT /F1 12 Tf 40 477 Td (DPH 21%:      1 319 008.26 Kc) Tj ET
+BT /F2 14 Tf 300 492 Td (K UHRADE CELKEM:) Tj ET
+BT /F2 16 Tf 300 467 Td (7 600 000.00 CZK) Tj ET
+BT /F1 12 Tf 40 192 Td (Vystavil \(Dodavatel\):) Tj ET
+BT /F1 12 Tf 320 192 Td (Prevzal \(Zakaznik\):) Tj ET
+0.1 0.1 0.8 RG
+0.1 0.1 0.8 rg
+60 152 m 62 174 68 174 73 151 c 75 170 78 170 83 158 c 85 177 89 177 94 158 c 96 184 104 184 109 149 c 111 172 117 172 122 151 c 124 175 129 175 134 153 c 136 182 146 182 151 150 c 153 170 160 170 165 150 c 175 145 205 155 235 150 c S
+0 0 0 RG
+0 0 0 rg
+1 w 320 142 m 500 142 l S
+0.1 0.1 0.1 RG
+0.1 0.1 0.1 rg
+350 157 m 352 172 360 172 365 157 c 367 187 375 187 380 157 c 382 172 391 172 396 158 c 398 185 406 185 411 158 c 413 181 423 181 428 150 c 430 169 435 169 440 159 c 442 178 453 178 458 152 c 460 172 471 172 476 152 c 486 147 516 157 546 152 c S
+endstream
+endobj
+xref
+0 5
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000354 00000 n 
+trailer
+<< /Size 5 /Root 1 0 R >>
+startxref
+2417
+%%EOF

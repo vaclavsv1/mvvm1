@@ -1,0 +1,38 @@
+[
+  {
+    "brand": "aaaa",
+    "model": "aaaaaa",
+    "year": 444,
+    "price": 4564545,
+    "color": "modra",
+    "mileage": 12235,
+    "id": 1,
+    "sold_to": "Jan Pak",
+    "sold_date": "12.01.2026 12:58",
+    "vat_mode": "S DPH"
+  },
+  {
+    "brand": "Renault",
+    "model": "Thalia",
+    "year": 2012,
+    "price": 55000,
+    "color": "Červená",
+    "mileage": 140000,
+    "id": 18,
+    "sold_to": "Focus Bank",
+    "sold_date": "12.01.2026 13:18",
+    "vat_mode": "Bez DPH"
+  },
+  {
+    "brand": "Lamborghini",
+    "model": "Urus",
+    "year": 2025,
+    "price": 7600000,
+    "color": "Žlutá",
+    "mileage": 545,
+    "id": 4,
+    "sold_to": "Jan Jan",
+    "sold_date": "12.01.2026 13:46",
+    "vat_mode": "S DPH"
+  }
+]

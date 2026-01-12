@@ -1,0 +1,71 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> /F2 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> >> >> /MediaBox [0 0 595 842] /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2135 >>
+stream
+0 0 0 RG
+0 0 0 rg
+0 0 0 RG
+0 0 0 rg
+BT /F2 18 Tf 40 802 Td (FAKTURA - DANOVY DOKLAD) Tj ET
+BT /F2 14 Tf 350 802 Td (Cislo: 20240018) Tj ET
+1 w 40 782 m 550 782 l S
+BT /F2 12 Tf 40 762 Td (DODAVATEL:) Tj ET
+BT /F1 12 Tf 40 747 Td (Python Motors s.r.o.) Tj ET
+BT /F1 12 Tf 40 732 Td (Programatorska 42, Plzen) Tj ET
+BT /F2 12 Tf 300 762 Td (ODBERATEL:) Tj ET
+BT /F1 12 Tf 300 747 Td (Focus Bank) Tj ET
+BT /F1 12 Tf 300 732 Td (Rezim: Prenesena dan) Tj ET
+BT /F1 10 Tf 40 692 Td (Banka: 123-456789/0100) Tj ET
+BT /F1 10 Tf 40 677 Td (Variabilni symbol: 202418) Tj ET
+BT /F1 10 Tf 300 692 Td (Datum vystaveni: 12.01.2026) Tj ET
+1 w 40 622 m 550 622 l S
+BT /F2 12 Tf 40 634 Td (Polozka / Popis) Tj ET
+BT /F2 12 Tf 350 634 Td (Zaklad) Tj ET
+BT /F2 12 Tf 420 634 Td (DPH) Tj ET
+BT /F2 12 Tf 490 634 Td (Celkem) Tj ET
+1 w 40 612 m 550 612 l S
+BT /F1 12 Tf 40 592 Td (Auto: Renault Thalia \(2012\)) Tj ET
+BT /F1 12 Tf 40 577 Td (VIN: ...000018, Najeto: 140000 km) Tj ET
+BT /F1 12 Tf 350 592 Td (45455) Tj ET
+BT /F1 12 Tf 420 592 Td (9545) Tj ET
+BT /F1 12 Tf 490 592 Td (55000) Tj ET
+1 w 40 562 m 550 562 l S
+BT /F1 12 Tf 40 492 Td (Zaklad dane:  45 454.55 Kc) Tj ET
+BT /F1 12 Tf 40 477 Td (DPH 21%:      9 545.45 Kc) Tj ET
+BT /F2 14 Tf 300 492 Td (K UHRADE CELKEM:) Tj ET
+BT /F2 16 Tf 300 467 Td (45 454.55 CZK) Tj ET
+BT /F1 8 Tf 300 447 Td (\(Fakturace bez DPH\)) Tj ET
+BT /F1 12 Tf 40 192 Td (Vystavil \(Dodavatel\):) Tj ET
+BT /F1 12 Tf 320 192 Td (Prevzal \(Zakaznik\):) Tj ET
+0.1 0.1 0.8 RG
+0.1 0.1 0.8 rg
+60 152 m 62 170 69 170 74 152 c 76 176 79 176 84 154 c 86 179 96 179 101 146 c 103 161 108 161 113 152 c 115 179 120 179 125 155 c 127 181 130 181 135 150 c 137 178 147 178 152 155 c 154 178 160 178 165 149 c 167 166 177 166 182 152 c 192 147 222 157 252 152 c S
+0 0 0 RG
+0 0 0 rg
+1 w 320 142 m 500 142 l S
+0.1 0.1 0.1 RG
+0.1 0.1 0.1 rg
+350 157 m 352 176 359 176 364 159 c 366 188 376 188 381 159 c 383 179 387 179 392 159 c 394 181 397 181 402 154 c 404 174 413 174 418 160 c 420 176 425 176 430 151 c 432 175 436 175 441 162 c 443 186 449 186 454 157 c 456 174 463 174 468 160 c 470 181 477 181 482 157 c 492 152 522 162 552 157 c S
+endstream
+endobj
+xref
+0 5
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000354 00000 n 
+trailer
+<< /Size 5 /Root 1 0 R >>
+startxref
+2541
+%%EOF
